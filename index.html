@@ -154,11 +154,19 @@ h1{font-size:clamp(40px,6vw,76px)} h2{font-size:clamp(32px,4vw,52px);margin-bott
 .prices th,.prices td{padding:16px 20px;text-align:left;border-bottom:1px solid var(--surface)}
 .prices th{background:var(--surface);color:var(--strong)}
 .loyal{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,70px);align-items:center}
-.loyal__card{background:var(--card);border:2px dashed var(--accent2);border-radius:24px;padding:28px;display:grid;gap:20px;justify-items:center}
-.loyal__card img{width:110px}
-.loyal__dots{display:grid;grid-template-columns:repeat(5,44px);gap:12px}
-.loyal__dots i{aspect-ratio:1;border-radius:50%;border:2px solid var(--accent)}
-.gallery{grid-template-columns:1.4fr 1fr 1fr}
+.loyal__card{background:#163F1E;color:#FFFCF5;border-radius:22px;padding:30px 30px 26px;display:grid;gap:24px;box-shadow:0 24px 50px rgba(22,63,30,.28);outline:1.5px solid #C29228;outline-offset:-10px;max-width:440px;width:100%;justify-self:center;transform:rotate(-2deg)}
+.loyal__head{display:flex;align-items:center;gap:14px}
+.loyal__logo{width:58px;height:58px;border-radius:50%;background:#FFFCF5;display:grid;place-items:center;flex:none}
+.loyal__logo img{width:44px}
+.loyal__head b{display:block;font-family:var(--head);font-size:1.6rem;font-weight:600;line-height:1.1}
+.loyal__head small{display:block;color:#C29228;letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;margin-top:4px}
+.loyal__dots{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.loyal__dots i{aspect-ratio:1;border-radius:50%;border:2px dashed rgba(255,252,245,.45);display:grid;place-items:center;font-style:normal}
+.loyal__dots i.on{border:2px solid #C29228;background:rgba(194,146,40,.15)}
+.loyal__dots i.on svg{width:58%;fill:#C29228}
+.loyal__dots i.gift{background:#C29228;border:0;color:#163F1E;font-weight:800;font-size:.72rem;text-transform:uppercase;letter-spacing:.04em}
+.loyal__foot{display:flex;align-items:flex-end;gap:10px;font-size:.8rem;color:rgba(255,252,245,.7)}
+.loyal__foot .line{flex:1;border-bottom:1px solid rgba(255,252,245,.4);height:1px}
 @media (max-width:760px){.loyal,.nums__grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}}
 .nav__name{display:flex;flex-direction:column;line-height:1;white-space:nowrap}
 .nav__name small{font-family:'Nunito',sans-serif;font-size:12px;letter-spacing:.06em;color:var(--text);opacity:.8;margin-top:5px}
@@ -284,11 +292,15 @@ h1{font-size:clamp(40px,6vw,76px)} h2{font-size:clamp(32px,4vw,52px);margin-bott
 
 <section class="section section--alt"><div class="wrap loyal">
   <div class="reveal">
-    <div class="chap"><b>08</b>Tessera fedelta'</div>
+    <div class="chap"><b>08</b>Tessera fedelt&agrave;</div>
     <h2>Chi torna, viene premiato.</h2>
-    <p>Una tessera a timbri: un timbro a ogni toelettatura. Dopo 10 timbri, una toelettatura e' in omaggio.</p>
+    <p>Una tessera a timbri: un timbro a ogni toelettatura. Dopo 10 timbri, una toelettatura &egrave; in omaggio.</p>
   </div>
-  <div class="loyal__card reveal" aria-hidden="true"><img src="img/cvd-icona.png" alt=""><div class="loyal__dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+  <div class="loyal__card reveal" aria-hidden="true">
+    <div class="loyal__head"><span class="loyal__logo"><img src="img/cvd-icona.png" alt=""></span><div><b>CuraVivaDog</b><small>Tessera fedelt&agrave;</small></div></div>
+    <div class="loyal__dots"><i class="on"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="5" ry="4.2"/><ellipse cx="5.5" cy="10" rx="2.2" ry="2.8"/><ellipse cx="18.5" cy="10" rx="2.2" ry="2.8"/><ellipse cx="9" cy="5.5" rx="2.1" ry="2.7"/><ellipse cx="15" cy="5.5" rx="2.1" ry="2.7"/></svg></i><i class="on"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="5" ry="4.2"/><ellipse cx="5.5" cy="10" rx="2.2" ry="2.8"/><ellipse cx="18.5" cy="10" rx="2.2" ry="2.8"/><ellipse cx="9" cy="5.5" rx="2.1" ry="2.7"/><ellipse cx="15" cy="5.5" rx="2.1" ry="2.7"/></svg></i><i class="on"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="5" ry="4.2"/><ellipse cx="5.5" cy="10" rx="2.2" ry="2.8"/><ellipse cx="18.5" cy="10" rx="2.2" ry="2.8"/><ellipse cx="9" cy="5.5" rx="2.1" ry="2.7"/><ellipse cx="15" cy="5.5" rx="2.1" ry="2.7"/></svg></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="gift">Gratis</i></div>
+    <div class="loyal__foot"><span>Nome</span><span class="line"></span></div>
+  </div>
 </div></section>
 
 
@@ -337,7 +349,7 @@ h1{font-size:clamp(40px,6vw,76px)} h2{font-size:clamp(32px,4vw,52px);margin-bott
   <div><a href="https://www.instagram.com/curavivadog/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/curavivadog" target="_blank" rel="noopener">Facebook</a></div>
 </div></footer>
 
-<details class="draft"><summary>Bozza &middot; 7 domande per completare il sito</summary><ol><li><b>Tito:</b> Ricerca marchi UIBM/EUIPO su "Cura Viva" e parere avvocato: fatti? Dominio.</li><li><b>Antonella:</b> Foto dei porta cellulari della tua linea.</li><li><b>Antonella:</b> Prezzo del taxi dog.</li><li><b>Antonella:</b> Orari del negozio.</li><li><b>Antonella:</b> Prima/dopo veri e 3 messaggi di clienti contenti, col loro permesso.</li><li><b>Antonella:</b> Tratti anche i gatti in toelettatura?</li><li><b>Antonella:</b> Il 338 616 3394 e' su WhatsApp Business?</li></ol></details>
+<details class="draft"><summary>Bozza &middot; domande per completare il sito</summary><ol><li><b>Tito:</b> Ricerca marchi UIBM/EUIPO su "Cura Viva" e parere avvocato: fatti? Dominio.</li><li><b>Antonella:</b> Foto dei porta cellulari della tua linea.</li><li><b>Antonella:</b> Prezzo del taxi dog.</li><li><b>Antonella:</b> Orari del negozio.</li><li><b>Antonella:</b> Prima/dopo veri e 3 messaggi di clienti contenti, col loro permesso.</li><li><b>Antonella:</b> Tratti anche i gatti in toelettatura?</li><li><b>Antonella:</b> Il 338 616 3394 e' su WhatsApp Business?</li></ol></details>
 <a class="wa-fab" href="https://wa.me/393386163394?text=Ciao%20Antonella%2C%20vorrei%20informazioni%20per%20il%20mio%20cane" target="_blank" rel="noopener" aria-label="Scrivimi su WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.6C28.8 8.6 23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></svg></a>
 
 <script>
